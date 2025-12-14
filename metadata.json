@@ -1,0 +1,5 @@
+{
+  "name": "HemoGestão AI",
+  "description": "Smart Blood Bank Inventory Management system featuring real-time tracking, visualization, and Gemini-powered insights for stock optimization and donor campaign planning.",
+  "requestFramePermissions": []
+}
